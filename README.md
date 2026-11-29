@@ -37,22 +37,22 @@ Total: **162,445** lines of code across **686** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,525 · **Forks**: 146 · **Open issues**: 277 · **Contributors**: 44
+- **Stars**: 6,529 · **Forks**: 147 · **Open issues**: 277 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 397 · **Open PRs**: 45 · **Closed issues**: 257 · **Open issues**: 20 · **Commits**: 542
+- **Releases**: 9 · **Merged PRs**: 397 · **Open PRs**: 46 · **Closed issues**: 257 · **Open issues**: 20 · **Commits**: 542
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 6 | 0 | 4 | 0 |
-| last60d | 2026-09-29 | 0 | 4 | 17 | 0 | 7 | 4 |
-| 90d | 2026-08-30 | 0 | 4 | 37 | 0 | 10 | 6 |
-| last180d | 2026-06-01 | 3 | 159 | 44 | 8 | 19 | 166 |
-| 360d | 2025-12-03 | 9 | 397 | 45 | 257 | 20 | 458 |
-| last720d | 2024-12-08 | 9 | 397 | 45 | 257 | 20 | 542 |
+| 30d | 2026-10-30 | 0 | 0 | 7 | 0 | 4 | 0 |
+| last60d | 2026-09-30 | 0 | 4 | 18 | 0 | 7 | 0 |
+| 90d | 2026-08-31 | 0 | 4 | 38 | 0 | 9 | 0 |
+| last180d | 2026-06-02 | 3 | 159 | 45 | 8 | 19 | 0 |
+| 360d | 2025-12-04 | 9 | 397 | 46 | 257 | 20 | 0 |
+| last720d | 2024-12-09 | 9 | 397 | 46 | 257 | 20 | 542 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mission-control lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:14:29Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:26:02Z._
