@@ -14,14 +14,14 @@ x install mission-control
 
 ## Code insight
 
-Total: **162,774** lines of code across **686** files in the top 5 languages.
+Total: **162,789** lines of code across **686** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 69,528 | 5,076 | 10,485 | 550 |
+| TypeScript | 69,541 | 5,076 | 10,486 | 550 |
 | Tsx | 40,897 | 948 | 3,229 | 95 |
 | Json | 36,888 | 0 | 0 | 20 |
-| Yaml | 8,368 | 29 | 2,156 | 4 |
+| Yaml | 8,368 | 29 | 2,154 | 4 |
 | JavaScript | 3,685 | 203 | 385 | 17 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **162,774** lines of code across **686** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.3.0` (2026-07-25)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 6,539 · **Forks**: 148 · **Open issues**: 277 · **Contributors**: 44
+- **Stars**: 6,543 · **Forks**: 149 · **Open issues**: 277 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 402 · **Open PRs**: 36 · **Closed issues**: 257 · **Open issues**: 20 · **Commits**: 548
+- **Releases**: 9 · **Merged PRs**: 405 · **Open PRs**: 36 · **Closed issues**: 262 · **Open issues**: 15 · **Commits**: 551
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 5 | 1 | 0 | 4 | 5 |
-| last60d | 2026-10-02 | 0 | 9 | 11 | 0 | 7 | 9 |
-| 90d | 2026-09-02 | 0 | 9 | 26 | 0 | 8 | 11 |
-| last180d | 2026-06-04 | 3 | 164 | 35 | 8 | 19 | 171 |
-| 360d | 2025-12-06 | 9 | 402 | 36 | 257 | 20 | 463 |
-| last720d | 2024-12-11 | 9 | 402 | 36 | 257 | 20 | 548 |
+| 30d | 2026-11-02 | 0 | 8 | 1 | 1 | 3 | 8 |
+| last60d | 2026-10-03 | 0 | 12 | 11 | 3 | 4 | 12 |
+| 90d | 2026-09-03 | 0 | 12 | 26 | 3 | 5 | 14 |
+| last180d | 2026-06-05 | 3 | 167 | 35 | 13 | 14 | 174 |
+| 360d | 2025-12-07 | 9 | 405 | 36 | 262 | 15 | 466 |
+| last720d | 2024-12-12 | 9 | 405 | 36 | 262 | 15 | 551 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mission-control lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:25:53Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:38:10Z._
